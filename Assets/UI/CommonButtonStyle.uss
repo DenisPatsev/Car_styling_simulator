@@ -1,0 +1,6 @@
+.common-button {
+}
+
+.common-button:active {
+    scale: 0.95 0.95;
+}

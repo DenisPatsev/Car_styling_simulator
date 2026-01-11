@@ -1,0 +1,97 @@
+.scroll-item {
+    width: 360px;
+    height: 170px;
+    margin-right: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/Content/2D/GlowVertical_2.png?fileID=2800000&guid=bba7a57eba7208d4ba0cbd53d59130d2&type=3#GlowVertical_2");
+    align-self: center;
+    font-size: 50px;
+    -unity-font: url("project://database/Assets/UI/Fonts/Pershotravneva55 SDF.asset");
+    text-shadow: deeppink 0px  0px 20px;
+    
+    -unity-font-style: bold;
+    border-radius: 30px;
+    border-width: 2px;
+    border-color: white;
+}
+
+.section-button {
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    width: 400px;
+    height: 180px;
+    font-size: 76px;
+    border-color: transparent;
+    background-color: transparent;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: white;
+    -unity-background-image-tint-color: rgb(90, 90, 90);
+    background-image: url("project://database/Assets/Content/2D/GlowVertical_2.png?fileID=2800000&guid=bba7a57eba7208d4ba0cbd53d59130d2&type=3#GlowVertical_2");
+}
+
+.section-button:hover {
+    -unity-background-image-tint-color: white;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    width: 400px;
+    height: 180px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-color: transparent;
+    background-image: url("project://database/Assets/Content/2D/GlowVertical_2.png?fileID=2800000&guid=bba7a57eba7208d4ba0cbd53d59130d2&type=3#GlowVertical_2");
+    font-size: 76px;
+    scale: 1.15 1.15;
+}
+
+.styling-back-button {
+    margin-top: 40px;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 30px;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 150px;
+    font-size: 47px;
+    align-self: flex-start;
+    background-image: url("project://database/Assets/Content/2D/BackButton.png?fileID=2800000&guid=167027d94a735fc459a813730fde647e&type=3#BackButton");
+    background-color: rgba(188, 188, 188, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    -unity-background-image-tint-color: darkgray;
+}
+
+.styling-back-button:hover {
+    margin-top: 40px;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 30px;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 150px;
+    font-size: 47px;
+    align-self: flex-start;
+    background-image: url("project://database/Assets/Content/2D/BackButton.png?fileID=2800000&guid=167027d94a735fc459a813730fde647e&type=3#BackButton");
+    background-color: rgba(188, 188, 188, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    -unity-background-image-tint-color: rgb(215, 215, 215);
+    scale: 1.15 1.15;
+}

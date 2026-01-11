@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ef141dc98b25d438a3e02c720a697a, type: 3}
+  m_Name: CameraPointData
+  m_EditorClassIdentifier: Assembly-CSharp::CameraPointData
+  points:
+  - transform: {fileID: 0}
+    initialPosition: {x: -2.454, y: 0.243, z: 1.668}
+    initialRotation: {x: -0, y: 90, z: 0}
+    moveSpeed: {x: 0.24, y: 0, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 45
+    fovChangeSpeed: 0
+    moveDuration: 3
+    isLookToTarget: 0
+  - transform: {fileID: 0}
+    initialPosition: {x: 0.072, y: 0.499, z: 4.835}
+    initialRotation: {x: -0, y: 180, z: 0}
+    moveSpeed: {x: 0, y: 0, z: -0.45}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 30
+    fovChangeSpeed: 0
+    moveDuration: 3
+    isLookToTarget: 0
+  - transform: {fileID: 0}
+    initialPosition: {x: 2.366, y: 1.672, z: 2.042}
+    initialRotation: {x: 27.160194, y: 230.18916, z: 0.0000076766655}
+    moveSpeed: {x: 0, y: 0.4, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 35
+    fovChangeSpeed: 0
+    moveDuration: 3
+    isLookToTarget: 1
+  - transform: {fileID: 0}
+    initialPosition: {x: 2.518, y: 0.317, z: -3.494}
+    initialRotation: {x: 0, y: 328.41644, z: 0}
+    moveSpeed: {x: -0.13, y: 0, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 35
+    fovChangeSpeed: 0
+    moveDuration: 3
+    isLookToTarget: 0
+  - transform: {fileID: 0}
+    initialPosition: {x: 0, y: 4.008, z: -4.443}
+    initialRotation: {x: 90, y: 0, z: 0}
+    moveSpeed: {x: 0, y: 0.74, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 40
+    fovChangeSpeed: 0
+    moveDuration: 4
+    isLookToTarget: 1
+  - transform: {fileID: 0}
+    initialPosition: {x: 5.58, y: 4.44, z: -6.5}
+    initialRotation: {x: 18.960007, y: 303.60474, z: 0.0000027082556}
+    moveSpeed: {x: 0.33, y: 0, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 65
+    fovChangeSpeed: 0
+    moveDuration: 3
+    isLookToTarget: 0
+  - transform: {fileID: 0}
+    initialPosition: {x: -2.232, y: 1.169, z: 4.118}
+    initialRotation: {x: 14.086128, y: 130.9639, z: -0.00000044012083}
+    moveSpeed: {x: -0.2, y: 0, z: 0}
+    rotationSpeed: {x: 0, y: -0.33, z: 0}
+    fov: 45
+    fovChangeSpeed: -0.91
+    moveDuration: 3
+    isLookToTarget: 1
+  - transform: {fileID: 0}
+    initialPosition: {x: 1.749, y: 0.499, z: 5.319}
+    initialRotation: {x: 0, y: 203.47118, z: 0}
+    moveSpeed: {x: 0, y: 0.18, z: 0}
+    rotationSpeed: {x: 0, y: 0, z: 0}
+    fov: 30
+    fovChangeSpeed: -1.04
+    moveDuration: 3
+    isLookToTarget: 0
